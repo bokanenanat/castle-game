@@ -559,7 +559,7 @@
         this.y = Math.random() * bg.height;
         this.moveX = (Math.random() - 0.5) * 0.5;
         this.moveY = (Math.random() - 0.5) * 0.5;
-        this.size = Math.random() * 2;
+        this.size = Math.random() * 1.5;
         this.opacity = Math.random() + 0.09;
       }
       update() {
@@ -575,12 +575,12 @@
       draw() {
         pn.beginPath();
         pn.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        pn.fillStyle = `rgba(80,40,100,${this.opacity})`;
+        pn.fillStyle = `rgba(120,20,140,${this.opacity})`;
         pn.fill();
       }
     }
 
-    for (let i = 0; i < 190; i++) {
+    for (let i = 0; i < 200; i++) {
       atoms.push(new creatAtom());
     }
 
